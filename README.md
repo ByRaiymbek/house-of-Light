@@ -1,9 +1,7 @@
 # Maison Lumière
 
 A fine-jewelry storefront for Maison Lumière Paris, featuring an interactive product collection and a concierge inquiry system.
-
-[\<p align="center">   \<a href="[https://github.com/ByRaiymbek/house-of-Light/releases/tag/video](https://github.com/ByRaiymbek/house-of-Light/releases/tag/video)">     \<strong>▶ Watch Project Demo\</strong>   \</a> \</p>
-](https://github.com/ByRaiymbek/house-of-Light/releases/download/video/maison_lumiere_final.mp4)
+https://github.com/ByRaiymbek/house-of-Light/releases/download/video/maison_lumiere_final.mp4
 ## Features
 
 - Product collection with category filters
